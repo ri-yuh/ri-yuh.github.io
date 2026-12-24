@@ -1,1 +1,94 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ria | IT Student Portfolio</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head><body><header><a class="brand" href="index.html">R<span>.</span></a><button class="menu-toggle" aria-label="Toggle navigation">☰</button><nav><a class="active" href="index.html">Home</a><a href="personal.html">Personal</a><a href="academic.html">Academic</a></nav></header><main><section class="hero wrap"><div><p class="eyebrow">PERSONAL &amp; ACADEMIC PORTFOLIO</p><h1>Hello, I'm <em>Ria.</em></h1><p class="lead">A fourth-year Information Technology student with an interest in creating thoughtful, practical, and user-focused digital solutions.</p><p class="muted">I'm continuously learning, exploring technology, and developing my skills as I work toward becoming an IT professional.</p><div class="actions"><a class="btn" href="academic.html">Explore my work</a><a class="btn outline" href="personal.html">Get to know me</a></div></div><div class="photo"><img class="profile-photo" src="ria-photo.jpg" alt="Portrait of Ria"></div></section><section class="soft"><div class="wrap center"><p class="eyebrow">A LITTLE ABOUT ME</p><h2>Curious by nature.<br><em>Always learning.</em></h2><p>I enjoy understanding how things work, approaching challenges logically, and finding ways to improve ideas through technology.</p></div></section><section class="wrap section"><p class="eyebrow">EXPLORE</p><h2>A little more about me</h2><div class="cards"><a class="card" href="personal.html"><small>01 / PERSONAL</small><h3>Beyond the screen</h3><p>Learn more about my personality and the values that shape how I approach things.</p><strong>View personal page ↗</strong></a><a class="card" href="academic.html"><small>02 / ACADEMIC</small><h3>My learning journey</h3><p>Explore my academic background, developing skills, and featured project experience.</p><strong>View academic page ↗</strong></a></div></section></main><footer><div class="wrap foot"><span>© <span id="year"></span> Ria</span><span>Built with HTML, CSS &amp; JavaScript</span></div></footer><script src="script.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Ria | IT Student Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script>
+        (function () {
+            try {
+                if (localStorage.getItem('theme') === 'dark') {
+                    document.documentElement.setAttribute('data-theme', 'dark');
+                }
+            } catch (e) { }
+        })();
+    </script>
+</head>
+
+<body>
+    <header><a class="brand" href="index.html">R<span>.</span></a>
+        <div class="header-controls">
+            <nav><a class="active" href="index.html">Home</a><a href="personal.html">Personal</a><a
+                    href="academic.html">Academic</a></nav>
+            <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false"
+                title="Switch to dark mode">
+                <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z" />
+                </svg>
+                <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="5" />
+                    <line x1="12" y1="1" x2="12" y2="3" />
+                    <line x1="12" y1="21" x2="12" y2="23" />
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+                    <line x1="1" y1="12" x2="3" y2="12" />
+                    <line x1="21" y1="12" x2="23" y2="12" />
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+                </svg>
+            </button>
+            <button class="menu-toggle" type="button" aria-label="Toggle navigation">☰</button>
+        </div>
+    </header>
+    <main>
+        <section class="hero wrap">
+            <div>
+                <p class="eyebrow">PERSONAL &amp; ACADEMIC PORTFOLIO</p>
+                <h1>Hello, I'm <em>Ria.</em></h1>
+                <p class="lead">A fourth-year Information Technology student with an interest in creating thoughtful,
+                    practical, and user-focused digital solutions.</p>
+                <p class="muted">I'm continuously learning, exploring technology, and developing my skills as I work
+                    toward becoming an IT professional.</p>
+                <div class="actions"><a class="btn" href="academic.html">Explore my work</a><a class="btn outline"
+                        href="personal.html">Get to know me</a></div>
+            </div>
+            <div class="photo"><img class="profile-photo" src="ria-photo.jpg" alt="Portrait of Ria"></div>
+        </section>
+        <section class="soft">
+            <div class="wrap center">
+                <p class="eyebrow">A LITTLE ABOUT ME</p>
+                <h2>Curious by nature.<br><em>Always learning.</em></h2>
+                <p>I enjoy understanding how things work, approaching challenges logically, and finding ways to improve
+                    ideas through technology.</p>
+            </div>
+        </section>
+        <section class="wrap section">
+            <p class="eyebrow">EXPLORE</p>
+            <h2>A little more about me</h2>
+            <div class="cards"><a class="card" href="personal.html"><small>01 / PERSONAL</small>
+                    <h3>Beyond the screen</h3>
+                    <p>Learn more about my personality and the values that shape how I approach things.</p><strong>View
+                        personal page ↗</strong>
+                </a><a class="card" href="academic.html"><small>02 / ACADEMIC</small>
+                    <h3>My learning journey</h3>
+                    <p>Explore my academic background, developing skills, and featured project experience.</p>
+                    <strong>View academic page ↗</strong>
+                </a></div>
+        </section>
+    </main>
+    <footer>
+        <div class="wrap foot"><span>© <span id="year"></span> Ria</span><span>Built with HTML, CSS &amp;
+                JavaScript</span></div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
